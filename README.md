@@ -32,7 +32,6 @@ This project analyzes RMA data using SQL to uncover patterns in product returns 
 ---
 
 ## 📂 Files Included
-.
 └── SQL-RMA-Analysis-Report.docx   # Full analysis and SQL queries
 
 ---
